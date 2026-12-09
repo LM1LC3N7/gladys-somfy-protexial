@@ -230,5 +230,6 @@ The address, the access code and the card stay in Gladys (the code and the
 card as secrets, never sent back to the browser). The integration only talks
 to the panel, on your local network, like your browser: the web page of these
 panels is plain, unencrypted HTTP, so the codes travel in clear on the local
-network, exactly as when you log in yourself. Somfy, Protexial and Protexiom
-are trademarks of Somfy; this integration is not affiliated with Somfy.
+network, exactly as when you log in yourself.
+
+Somfy, Protexial, Protexiom and the Somfy logo are trademarks of SOMFY ACTIVITES SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOMFY ACTIVITES SA.

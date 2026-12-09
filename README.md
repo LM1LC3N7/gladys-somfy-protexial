@@ -107,5 +107,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Somfy, Protexial and Protexiom are trademarks of Somfy; this
-project is not affiliated with Somfy.
+Apache-2.0.
+
+Somfy, Protexial, Protexiom and the Somfy logo are trademarks of SOMFY ACTIVITES SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOMFY ACTIVITES SA.

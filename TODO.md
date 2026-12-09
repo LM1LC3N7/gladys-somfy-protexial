@@ -189,3 +189,4 @@ up to date at the end of every milestone.
   reads them conditionally (elements only when status.xml changed or a door
   is open, the journal every 5 minutes) and they need real pages to map the
   element labels in every language.
+- Logo (2026-12-09): forbidden. https://www.somfy-group.com/en-en/legal-notices §4: any reproduction, modification or use of the logos, without the express prior consent of SOMFY ACTIVITES SA, is strictly prohibited. Owner SOMFY ACTIVITES SA read there.
