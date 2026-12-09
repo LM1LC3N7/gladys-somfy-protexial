@@ -241,7 +241,5 @@ carte comme secrets, jamais renvoyés au navigateur). L'intégration ne parle
 qu'à la centrale, sur votre réseau local, comme votre navigateur : la page web
 de ces centrales est en HTTP non chiffré, les codes y circulent donc en clair
 sur le réseau local, exactement comme lorsque vous vous connectez vous-même.
-Somfy, Protexial et Protexiom sont des marques de Somfy ; cette intégration est
-sans lien avec Somfy.
 
 Somfy, Protexial, Protexiom et le logo Somfy sont des marques de SOMFY ACTIVITES SA. Cette intégration est non officielle, sans lien avec SOMFY ACTIVITES SA ni approuvée par SOMFY ACTIVITES SA.

@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- French guide: the earlier trademark sentence replaced by the completed notice
+
 ## [0.1.3] - 2026-12-09
 
 ### Changed
